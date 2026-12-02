@@ -77,7 +77,7 @@ export function SiteHeader() {
               <Link
                 key={item.label}
                 to={item.to}
-                hash={item.hash}
+                {...(item.hash ? { hash: item.hash } : {})}
                 className="store-header__link"
               >
                 {item.label}
@@ -113,7 +113,11 @@ export function SiteHeader() {
           <nav className="mobile-menu-sheet__navigation" aria-label="Mobile navigation">
             {navigation.map((item) => (
               <SheetClose asChild key={item.label}>
-                <Link to={item.to} hash={item.hash} className="mobile-menu-sheet__link">
+                <Link
+                  to={item.to}
+                  {...(item.hash ? { hash: item.hash } : {})}
+                  className="mobile-menu-sheet__link"
+                >
                   {item.label}
                 </Link>
               </SheetClose>
