@@ -31,3 +31,4 @@ use the editor.
 
 ## Project architecture
 - Keep the boutique catalog in centralized static data and demo cart/newsletter interactions in client-side UI so the storefront works without external services.
+- Mount the shared storefront provider in the root layout so bag state remains available across pages.
